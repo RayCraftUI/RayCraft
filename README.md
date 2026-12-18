@@ -12,7 +12,7 @@ Support: https://support.raycraft.dev (support@raycraft.dev). Security reports: 
 
 ## Run
 
-Needs the .NET 10 SDK.
+Needs the .NET 11 SDK.
 
 ```
 dotnet run --project src/RayCraft.Examples
