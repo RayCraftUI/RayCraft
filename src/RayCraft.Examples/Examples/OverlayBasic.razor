@@ -12,7 +12,6 @@
     private async Task Run()
     {
         _busy = true;
-        StateHasChanged();
         await Task.Delay(2000);
         _busy = false;
     }

@@ -12,7 +12,6 @@
     {
         _saving = true;
         _status = "Saving...";
-        StateHasChanged();
         await Task.Delay(1500);
         _saving = false;
         _status = "Saved";

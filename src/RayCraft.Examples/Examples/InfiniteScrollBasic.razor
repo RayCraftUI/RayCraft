@@ -17,7 +17,6 @@
     private async Task Load()
     {
         _loading = true;
-        StateHasChanged();
         await Task.Delay(600);
         _items.AddRange(Enumerable.Range(_items.Count + 1, 15));
         _loading = false;

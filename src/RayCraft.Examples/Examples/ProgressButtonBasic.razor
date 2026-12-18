@@ -14,7 +14,7 @@
         for (var step = 0; step <= 100; step += 10)
         {
             _progress = step;
-            StateHasChanged();
+            await InvokeAsync(StateHasChanged);
             await Task.Delay(150);
         }
 
@@ -25,7 +25,6 @@
     private async Task Wait()
     {
         _waiting = true;
-        StateHasChanged();
         await Task.Delay(1500);
         _waiting = false;
     }
