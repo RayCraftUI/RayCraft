@@ -1,5 +1,5 @@
 <div class="doc-stack">
-    <ChipSet TValue="string" Label="Filters" Items="_filters" Multiple="true" @bind-Values="_selected" />
+    <ChipSet TValue="string" Label="Filters (first 3 shown)" Items="_filters" Multiple="true" MaxVisible="3" @bind-Values="_selected" />
     <ChipSet TValue="string" Label="Sort by (one)" Items="_sorts" @bind-Value="_sort" />
     <span>@string.Join(", ", _selected); sorted by @_sort</span>
 </div>

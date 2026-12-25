@@ -1,0 +1,5 @@
+<Autocomplete TItem="string" Label="Tag" Items="_tags" CreateItem="@(text => text)" OnCreated="_tags.Add" />
+
+@code {
+    private readonly List<string> _tags = ["bug", "feature"];
+}

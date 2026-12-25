@@ -1,5 +1,5 @@
 <div class="doc-stack">
-    <ColorPicker @bind-Value="_color" Label="Brand color" Presets="_presets" />
+    <ColorPicker @bind-Value="_color" Label="Brand color" Presets="_presets" ShowEyeDropper />
     <div style="height:2rem;background-color:@(_color ?? "transparent");border:1px solid var(--raycraft-border)"></div>
     <span>Value: @(_color ?? "none")</span>
 </div>

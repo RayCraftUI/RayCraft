@@ -1,0 +1,11 @@
+<div style="display:flex;gap:1em;flex-wrap:wrap">
+    <Sortable @ref="_free" TItem="string" @bind-Items="_left" Group="people" TransferTo="_picked" TransferLabel="Add {0}" Label="Available" />
+    <Sortable @ref="_picked" TItem="string" @bind-Items="_right" Group="people" TransferTo="_free" TransferLabel="Remove {0}" Label="Chosen" />
+</div>
+
+@code {
+    private Sortable<string>? _free;
+    private Sortable<string>? _picked;
+    private IReadOnlyList<string> _left = ["Ana", "Boris"];
+    private IReadOnlyList<string> _right = ["Vera"];
+}

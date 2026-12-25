@@ -1,4 +1,4 @@
-<Switch @bind-Value="_on" Label="@($"Notifications: {(_on ? "on" : "off")}")" />
+<Switch @bind-Value="_on" Label="Notifications" OnText="On" OffText="Off" />
 
 @code {
     private bool _on = true;

@@ -1,0 +1,8 @@
+<div class="doc-stack">
+    <Pagination Count="40" @bind-Page="_page" ShowJump ShowFirstLast />
+    <span>Page @_page of 40</span>
+</div>
+
+@code {
+    private int _page = 1;
+}

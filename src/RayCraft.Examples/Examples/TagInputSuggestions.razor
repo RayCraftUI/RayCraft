@@ -1,0 +1,7 @@
+<TagInput @bind-Values="_tags" Label="Languages" Suggestions="Known" Placeholder="Type to see suggestions" />
+
+@code {
+    private static readonly string[] Known = ["C#", "F#", "TypeScript", "JavaScript", "Python", "Go", "Rust"];
+
+    private IReadOnlyCollection<string> _tags = [];
+}

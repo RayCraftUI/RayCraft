@@ -52,6 +52,8 @@ const titleOf = (file, control) => {
 };
 
 mkdirSync(targetDir, { recursive: true });
+const clock = join(sourceDir, 'DemoClock.cs');
+if (existsSync(clock)) writeFileSync(join(targetDir, 'DemoClock.cs'), rename(readFileSync(clock, 'utf8')));
 const sampleData = join(sourceDir, 'SampleData.cs');
 if (existsSync(sampleData)) writeFileSync(join(targetDir, 'SampleData.cs'), rename(readFileSync(sampleData, 'utf8')));
 const entries = new Map(names.map((n) => [n, []]));

@@ -1,0 +1,15 @@
+<div style="display:flex;min-height:14rem;border:1px solid var(--raycraft-border)">
+    <Drawer @bind-Open="_open" Mini="true" Collapsible="true" Temporary="false" Title="Navigation" PersistKey="docs-drawer" CollapseBelow="Breakpoint.Md">
+        <NavMenu Label="Sections">
+            <NavItem Href="components/drawer" Icon="IconName.Home" Tooltip="Home">Home</NavItem>
+            <NavItem Href="components/datagrid" Icon="IconName.Table" Tooltip="Tables">Tables</NavItem>
+        </NavMenu>
+    </Drawer>
+    <div style="flex:1;padding:1em">
+        <p>The state of the drawer is kept in local storage; the window width below 768 px closes it and widening the window restores your last choice.</p>
+    </div>
+</div>
+
+@code {
+    private bool _open = true;
+}

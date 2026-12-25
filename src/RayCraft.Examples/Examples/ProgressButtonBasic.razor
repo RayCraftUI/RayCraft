@@ -25,6 +25,7 @@
     private async Task Wait()
     {
         _waiting = true;
+        await InvokeAsync(StateHasChanged);
         await Task.Delay(1500);
         _waiting = false;
     }

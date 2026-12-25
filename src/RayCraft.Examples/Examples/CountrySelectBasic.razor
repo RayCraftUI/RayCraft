@@ -1,0 +1,8 @@
+<CountrySelect @bind-Value="_country" Label="Country" Preferred="Near" />
+<p>@_country</p>
+
+@code {
+    private static readonly string[] Near = ["BG", "RO", "GR"];
+
+    private string? _country;
+}

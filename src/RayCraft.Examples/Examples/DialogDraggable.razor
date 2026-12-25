@@ -1,0 +1,12 @@
+<Button OnClick="() => _open = true">Open draggable dialog</Button>
+
+<Dialog @bind-Open="_open" Title="Move me" Draggable>
+    <ChildContent>Drag the title bar, or hold Alt and press an arrow key.</ChildContent>
+    <Actions>
+        <Button OnClick="() => _open = false">Close</Button>
+    </Actions>
+</Dialog>
+
+@code {
+    private bool _open;
+}

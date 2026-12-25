@@ -1,0 +1,12 @@
+<div class="doc-stack">
+    <PhoneInput @bind-Value="_phone" @bind-Country="_country" Label="Mobile" Placeholder="888 123 456" />
+    <PhoneInput @bind-Value="_office" Label="Office (Europe only)" Countries="@_europe" Country="DE" />
+    <span>Stored: @(_phone ?? "none"), country @_country, office @(_office ?? "none")</span>
+</div>
+
+@code {
+    private string? _phone = "+359888123456";
+    private string _country = "BG";
+    private string? _office;
+    private readonly string[] _europe = ["DE", "FR", "IT", "ES", "BG", "NL", "PL", "AT"];
+}

@@ -1,0 +1,8 @@
+<div class="doc-stack">
+    <SearchBox @bind-Value="_text" SearchOnInput Label="Filter folders" />
+    <TreeView TItem="Folder" Items="SampleData.Folders" ChildrenSelector="@(f => f.Children)" ItemText="@(f => f.Name)" FilterText="@_text" Label="Folders" />
+</div>
+
+@code {
+    private string? _text;
+}

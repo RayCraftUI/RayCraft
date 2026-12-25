@@ -1,0 +1,9 @@
+<LoginForm Providers="_providers" OnForgotPassword="@(() => _last = "forgot")" OnProvider="id => _last = id" />
+
+<p>@_last</p>
+
+@code {
+    private string? _last;
+
+    private readonly LoginProvider[] _providers = [new("work", "Work account", IconName.User)];
+}

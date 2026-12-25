@@ -1,0 +1,7 @@
+<ListBox TValue="string" Label="Days" Items="Days" Multiple="true" ShowSelectAll="true" @bind-Values="_chosen" />
+
+@code {
+    private static readonly string[] Days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+
+    private IReadOnlyCollection<string> _chosen = [];
+}

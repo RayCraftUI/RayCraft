@@ -1,0 +1,10 @@
+<BottomNavigation Items="_items" Fixed="false" />
+
+@code {
+    private readonly BottomNavigationItem[] _items =
+    [
+        new("Home", IconName.Home, "/"),
+        new("Inbox", IconName.Mail, "components/bottomnavigation", "3"),
+        new("Profile", IconName.User, "components/avatar")
+    ];
+}

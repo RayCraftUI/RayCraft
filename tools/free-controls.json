@@ -19,7 +19,9 @@
     "OtpInput",
     "SearchBox",
     "PasswordStrength",
-    "InPlaceEditor"
+    "InPlaceEditor",
+    "PhoneInput",
+    "QuantityStepper"
   ],
   "ListSelection": [
     "Select",
@@ -28,11 +30,9 @@
     "MultiSelect",
     "ListBox",
     "Autocomplete",
-    "MultiColumnComboBox",
-    "Cascader",
     "DropDownTree",
     "TagInput",
-    "Mention"
+    "CountrySelect"
   ],
   "SlidersAndRating": [
     "Slider",
@@ -45,13 +45,9 @@
     "ColorPicker",
     "ColorPalette",
     "ColorButton",
-    "FileUpload",
-    "SignaturePad"
+    "FileUpload"
   ],
-  "Editors": [
-    "MarkdownEditor",
-    "AddressField"
-  ],
+  "Editors": [],
   "Choice": [
     "Checkbox",
     "CheckboxGroup",
@@ -60,8 +56,7 @@
     "Switch",
     "Chip",
     "ChipSet",
-    "ToggleGroup",
-    "TransferList"
+    "ToggleGroup"
   ],
   "DateTime": [
     "Calendar",
@@ -74,17 +69,14 @@
     "TimeField",
     "TimePicker",
     "TimeRangePicker",
-    "TimeSpanPicker",
-    "EventCalendar"
+    "TimeSpanPicker"
   ],
   "Forms": [
     "ErrorSummary",
     "FormLayout",
     "FormState",
     "LoginForm",
-    "RegisterForm",
-    "Captcha",
-    "FormBuilder"
+    "RegisterForm"
   ],
   "Layout": [
     "Container",
@@ -100,8 +92,7 @@
     "Splitter",
     "Accordion",
     "Collapse",
-    "TagCloud",
-    "TitleIndex"
+    "PageHeader"
   ],
   "Navigation": [
     "AppBar",
@@ -111,18 +102,17 @@
     "NavGroup",
     "Tabs",
     "Stepper",
-    "Wizard",
     "Breadcrumbs",
     "Menu",
     "MenuItem",
     "ContextMenu",
-    "MenuBar",
     "CommandContextMenu",
     "TextContextMenu",
-    "ProfileMenu",
     "Pagination",
     "TreeView",
-    "ScrollSpy"
+    "ScrollSpy",
+    "BottomNavigation",
+    "SubMenu"
   ],
   "Overlays": [
     "Dialog",
@@ -130,31 +120,28 @@
     "Popover",
     "Tooltip",
     "Overlay",
-    "Lightbox",
-    "Tour",
     "ColorDialog",
-    "FontDialog",
-    "SnackbarHost"
+    "SnackbarHost",
+    "BottomSheet"
   ],
   "Feedback": [
     "Alert",
     "Badge",
     "BusyOverlay",
-    "CookieConsent",
     "EmptyState",
-    "NotificationCenter",
     "ProgressBar",
     "ProgressCircular",
     "ResultPage",
     "Skeleton",
     "SkeletonPreset",
-    "Spinner"
+    "Spinner",
+    "AnnouncementBar",
+    "ConnectionStatus"
   ],
   "Content": [
     "Typography",
     "Icon",
     "Image",
-    "ImageGallery",
     "Avatar",
     "AvatarGroup",
     "Link",
@@ -164,22 +151,14 @@
     "Carousel",
     "Countdown",
     "Highlighter",
-    "Marquee",
-    "CodeBlock",
-    "Markdown",
-    "QrCode",
-    "Barcode",
-    "PricingTable",
-    "CommentThread",
-    "ActivityFeed"
+    "KeyboardKey",
+    "TruncatedText"
   ],
   "LightData": [
     "Table",
-    "ItemsTable",
     "List",
     "Repeater",
-    "VirtualList",
-    "PropertyGrid"
+    "VirtualList"
   ],
   "Drag": [
     "Sortable"
@@ -188,7 +167,8 @@
     "ThemeToggle",
     "ThemeMenu",
     "DensityToggle",
-    "LanguageToggle"
+    "LanguageToggle",
+    "UserSettingsScope"
   ],
   "Utilities": [
     "BreakpointObserver",

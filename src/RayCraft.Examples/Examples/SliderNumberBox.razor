@@ -1,0 +1,6 @@
+<Slider @bind-Value="_level" Label="Level" Min="0" Max="100" Step="5" ShowInput />
+<p>Level: @_level</p>
+
+@code {
+    private double _level = 40;
+}

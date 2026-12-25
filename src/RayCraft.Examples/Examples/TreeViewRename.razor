@@ -1,0 +1,11 @@
+<TreeView TItem="Folder" Items="_folders" ChildrenSelector="folder => folder.Children" ItemText="folder => folder.Name" AllowRename="true" OnRenamed="args => args.Item.Name = args.Text" />
+
+@code {
+    private readonly Folder[] _folders = [new() { Name = "Projects", Children = [new() { Name = "Archive" }] }];
+
+    private sealed class Folder
+    {
+        public string Name { get; set; } = string.Empty;
+        public Folder[] Children { get; init; } = [];
+    }
+}

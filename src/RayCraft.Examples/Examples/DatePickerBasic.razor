@@ -7,6 +7,6 @@
 @code {
     private DateTime? _date;
     private DateTime? _limited;
-    private readonly DateTime _first = new(DateTime.Today.Year, DateTime.Today.Month, 1);
+    private readonly DateTime _first = new(SampleData.Today.Year, SampleData.Today.Month, 1);
     private DateTime _last => _first.AddMonths(1).AddDays(-1);
 }

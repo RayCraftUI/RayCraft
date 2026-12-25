@@ -1,0 +1,15 @@
+<Button OnClick="() => _open = true">Filters</Button>
+
+<Drawer @bind-Open="_open" Title="Filters">
+    <ChildContent>
+        <p>Filter fields go here.</p>
+    </ChildContent>
+    <Footer>
+        <Button Variant="Variant.Text" OnClick="() => _open = false">Cancel</Button>
+        <Button OnClick="() => _open = false">Apply</Button>
+    </Footer>
+</Drawer>
+
+@code {
+    private bool _open;
+}

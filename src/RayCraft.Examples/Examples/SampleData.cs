@@ -6,6 +6,10 @@ public record Folder(string Name, List<Folder> Children);
 
 public static class SampleData
 {
+    public static DateTime Today => DemoClock.Instance.GetLocalNow().Date;
+
+    public static DateTime Now => DemoClock.Instance.GetLocalNow().DateTime;
+
     public static readonly List<Person> People =
     [
         new("Ivan Petrov", "Engineering", 34, 5200m, true),

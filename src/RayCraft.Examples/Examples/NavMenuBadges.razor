@@ -1,0 +1,19 @@
+<div style="display:flex;min-height:14rem;border:1px solid var(--raycraft-border)">
+    <Drawer @bind-Open="_open" Mini="true" Collapsible="true" Temporary="false" Title="Navigation">
+        <NavMenu Label="Sections">
+            <NavItem Href="components/navmenu" Icon="IconName.Home" Tooltip="Home" BadgeDot="true" BadgeSeverity="Severity.Success" BadgeLabel="Service is running">Home</NavItem>
+            <NavItem Href="components/datagrid" Icon="IconName.Table" Tooltip="Queue" Badge="12" BadgeLabel="12 messages waiting">Queue</NavItem>
+            <NavGroup Title="Settings" Icon="IconName.Settings" Badge="2" BadgeSeverity="Severity.Warning" BadgeLabel="2 warnings" Expanded="true">
+                <NavItem Href="components/button" Icon="IconName.User" Tooltip="Profile">Profile</NavItem>
+                <NavItem Href="components/textfield" Icon="IconName.Lock" Tooltip="Security" Badge="1" BadgeSeverity="Severity.Error" BadgeLabel="1 error">Security</NavItem>
+            </NavGroup>
+        </NavMenu>
+    </Drawer>
+    <div style="flex:1;padding:1em">
+        <p>Badges stay visible when the drawer shows only icons; a screen reader announces BadgeLabel after the link text.</p>
+    </div>
+</div>
+
+@code {
+    private bool _open = true;
+}

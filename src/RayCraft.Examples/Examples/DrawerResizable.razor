@@ -1,0 +1,9 @@
+<Button OnClick="() => _open = true">Details</Button>
+
+<Drawer @bind-Open="_open" Title="Details" Resizable="true" Anchor="DrawerAnchor.Right">
+    <p>Drag the edge to change the width.</p>
+</Drawer>
+
+@code {
+    private bool _open;
+}

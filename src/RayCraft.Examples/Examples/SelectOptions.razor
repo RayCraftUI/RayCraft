@@ -1,0 +1,13 @@
+<div class="doc-stack">
+    <Select TValue="string" @bind-Value="_size" Label="Size">
+        <SelectOption Value="@("S")">Small</SelectOption>
+        <SelectOption Value="@("M")">Medium</SelectOption>
+        <SelectOption Value="@("L")">Large</SelectOption>
+        <SelectOption Value="@("XL")" Disabled="true">Extra large (sold out)</SelectOption>
+    </Select>
+    <span>Selected: @_size</span>
+</div>
+
+@code {
+    private string _size = "M";
+}

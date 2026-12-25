@@ -1,0 +1,9 @@
+<Button OnClick="() => _open = true">Share</Button>
+
+<BottomSheet @bind-Open="_open" Title="Share">
+    <p>Choose how to share the file.</p>
+</BottomSheet>
+
+@code {
+    private bool _open;
+}

@@ -1,0 +1,5 @@
+<TreeView TItem="string" Items="_items" VirtualScroll="true" Height="16rem" Label="Records" />
+
+@code {
+    private readonly string[] _items = [.. Enumerable.Range(1, 10000).Select(number => $"Record {number}")];
+}

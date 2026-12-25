@@ -1,0 +1,11 @@
+<Tabs Reorderable="true" OnReordered="titles => _order = string.Join(',', titles)">
+    <TabPanel Title="First">One</TabPanel>
+    <TabPanel Title="Second">Two</TabPanel>
+    <TabPanel Title="Third">Three</TabPanel>
+</Tabs>
+
+<p>@_order</p>
+
+@code {
+    private string? _order;
+}

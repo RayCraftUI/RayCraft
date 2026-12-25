@@ -1,4 +1,4 @@
-<Stepper @bind-ActiveIndex="_step" OnFinish="@(() => _done = true)">
+<Stepper @bind-ActiveIndex="_step" AllowJumpBack="true" AllowJumpAhead="true" OnFinish="@(() => _done = true)">
     <StepperStep Title="Account" Validate="CheckAccount">
         <TextField @bind-Value="_name" Label="Your name" />
         @if (_error is not null)

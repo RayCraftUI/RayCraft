@@ -10,7 +10,7 @@
     [
         new("Insert today", () =>
         {
-            _text += " " + DateTime.Today.ToString("d");
+            _text += " " + SampleData.Today.ToString("d");
             StateHasChanged();
             return Task.CompletedTask;
         }, Icon: IconName.Add)

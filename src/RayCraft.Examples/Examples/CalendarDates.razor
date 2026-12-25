@@ -1,0 +1,7 @@
+<Calendar @bind-Dates="_days" />
+
+<p>@string.Join(", ", _days.Select(day => day.ToString("d")))</p>
+
+@code {
+    private IReadOnlyCollection<DateTime> _days = [];
+}

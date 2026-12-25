@@ -12,6 +12,7 @@
     {
         _saving = true;
         _status = "Saving...";
+        await InvokeAsync(StateHasChanged);
         await Task.Delay(1500);
         _saving = false;
         _status = "Saved";

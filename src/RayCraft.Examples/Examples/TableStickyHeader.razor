@@ -1,0 +1,9 @@
+<Table StickyHeader="true" MaxHeight="12em" Caption="Daily readings" Striped="true">
+    <thead><tr><th>Day</th><th>Value</th></tr></thead>
+    <tbody>
+        @for (var day = 1; day <= 30; day++)
+        {
+            <tr><td>Day @day</td><td>@(day * 7 % 31)</td></tr>
+        }
+    </tbody>
+</Table>

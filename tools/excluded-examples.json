@@ -1,5 +1,17 @@
 {
   "CalendarHeatmapBasic": "needs the HeatDay type of a paid chart control",
   "FullscreenBasic": "draws a LineChart, which is not in the free package",
-  "StatisticBasic": "draws a Sparkline, which is not in the free package"
+  "StatisticBasic": "draws a Sparkline, which is not in the free package",
+  "DialogPickers": "uses a control that is not in the free package",
+  "HotkeyInputBasic": "uses a control that is not in the free package",
+  "IconPickerBasic": "uses a control that is not in the free package",
+  "ImageAnnotatorBasic": "uses a control that is not in the free package",
+  "ImageCropperBasic": "uses a control that is not in the free package",
+  "ImageGalleryBasic": "uses a control that is not in the free package",
+  "MenuBarBasic": "uses a control that is not in the free package",
+  "AvatarUploadBasic": "uses a control that is not in the free package",
+  "ImageCropperTransform": "uses a control that is not in the free package",
+  "ImageZoomBasic": "uses a control that is not in the free package",
+  "LinkPreviewBasic": "uses a control that is not in the free package",
+  "RatingSummaryBasic": "uses a control that is not in the free package"
 }

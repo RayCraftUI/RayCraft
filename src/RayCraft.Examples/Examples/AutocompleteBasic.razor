@@ -1,5 +1,5 @@
 <div class="doc-stack">
-    <Autocomplete @bind-Value="_country" Items="_countries" Label="Country" Placeholder="Type to search" />
+    <Autocomplete @bind-Value="_country" Items="_countries" Label="Country (the last 3 choices lead the list)" RecentCount="3" Placeholder="Type to search" />
     <span>Selected: @(_country ?? "none")</span>
 </div>
 

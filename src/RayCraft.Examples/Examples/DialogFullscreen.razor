@@ -1,0 +1,12 @@
+<Button OnClick="() => _open = true">Open fullscreen dialog</Button>
+
+<Dialog @bind-Open="_open" Title="Fullscreen" Size="DialogSize.Fullscreen">
+    <ChildContent>The dialog fills the whole window; Escape or the close button leaves it.</ChildContent>
+    <Actions>
+        <Button OnClick="() => _open = false">Close</Button>
+    </Actions>
+</Dialog>
+
+@code {
+    private bool _open;
+}

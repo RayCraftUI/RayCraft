@@ -1,0 +1,6 @@
+<p>State: @_state. Turn the network off and on again to see the bar at the bottom of the window.</p>
+<ConnectionStatus PingUrl="favicon.png" PingSeconds="10" OnStateChanged="state => _state = state" />
+
+@code {
+    private ConnectionState _state = ConnectionState.Online;
+}

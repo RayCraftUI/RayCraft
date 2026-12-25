@@ -3,7 +3,7 @@
 
 @code {
     private DateTime? _last;
-    private readonly DateTime _first = new(DateTime.Today.Year, DateTime.Today.Month, 1);
+    private readonly DateTime _first = new(SampleData.Today.Year, SampleData.Today.Month, 1);
     private IEnumerable<DateTime> _marked => [_first.AddDays(3), _first.AddDays(9), _first.AddDays(16), _first.AddDays(22)];
 
     private string? Title(DateTime day) => _marked.Contains(day.Date) ? "Has events" : null;

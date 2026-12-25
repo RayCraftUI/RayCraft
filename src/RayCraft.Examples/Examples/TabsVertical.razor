@@ -1,0 +1,10 @@
+<Tabs Vertical="true" @bind-ActiveIndex="_tab">
+    <TabPanel Title="Profile">Profile settings</TabPanel>
+    <TabPanel Title="Security">Security settings</TabPanel>
+    <TabPanel Title="Billing">Billing settings</TabPanel>
+</Tabs>
+<p>Active tab index: @_tab (use ↑ ↓ Home End on the keyboard)</p>
+
+@code {
+    private int _tab;
+}

@@ -2,5 +2,5 @@
 <p>Value: @(_when?.ToString("g") ?? "none")</p>
 
 @code {
-    private DateTime? _when = DateTime.Today.AddHours(9);
+    private DateTime? _when = SampleData.Today.AddHours(9);
 }

@@ -1,0 +1,10 @@
+<Carousel Label="Colors" ShowThumbnails>
+    <CarouselSlide ThumbnailSrc="@Swatch("#0066cc")" ThumbnailAlt="Blue"><h3>Blue</h3><p>Swipe left or right, or pick a thumbnail.</p></CarouselSlide>
+    <CarouselSlide ThumbnailSrc="@Swatch("#2e7d32")" ThumbnailAlt="Green"><h3>Green</h3><p>The second slide.</p></CarouselSlide>
+    <CarouselSlide ThumbnailSrc="@Swatch("#b3261e")" ThumbnailAlt="Red"><h3>Red</h3><p>The third slide.</p></CarouselSlide>
+</Carousel>
+
+@code {
+    private static string Swatch(string color) =>
+        "data:image/svg+xml," + Uri.EscapeDataString($"<svg xmlns='http://www.w3.org/2000/svg' width='64' height='48'><rect width='64' height='48' fill='{color}'/></svg>");
+}

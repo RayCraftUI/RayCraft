@@ -1,0 +1,8 @@
+<Menu Label="View">
+    <MenuItem @bind-Checked="_grid" Shortcut="Ctrl+G">Grid</MenuItem>
+    <MenuItem Href="components/menu" Icon="IconName.Link">Help</MenuItem>
+</Menu>
+
+@code {
+    private bool? _grid = true;
+}

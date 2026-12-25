@@ -20,7 +20,7 @@
         _busy = true;
         await Task.Delay(1800);
         _count += 7;
-        _updated = DateTime.Now.ToString("T");
+        _updated = SampleData.Now.ToString("T");
         _busy = false;
     }
 }

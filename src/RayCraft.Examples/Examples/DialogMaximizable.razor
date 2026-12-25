@@ -1,0 +1,9 @@
+<Button OnClick="() => _open = true">Open a dialog</Button>
+
+<Dialog @bind-Open="_open" Title="Report preview" Maximizable="true">
+    <p>The button next to the close button switches between the normal size and the whole screen.</p>
+</Dialog>
+
+@code {
+    private bool _open;
+}

@@ -1,0 +1,9 @@
+<div class="doc-stack">
+    <Countdown Target="_target" ShowDays="false" Paused="_paused" Label="Pausable countdown" />
+    <Button OnClick="() => _paused = !_paused">@(_paused ? "Resume" : "Pause")</Button>
+</div>
+
+@code {
+    private readonly DateTimeOffset _target = DateTimeOffset.Now.AddMinutes(5);
+    private bool _paused;
+}

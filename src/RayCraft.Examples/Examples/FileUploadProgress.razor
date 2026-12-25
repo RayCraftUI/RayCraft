@@ -1,0 +1,12 @@
+<FileUpload Multiple="true" Upload="SendAsync" />
+
+@code {
+    private static async Task SendAsync(Microsoft.AspNetCore.Components.Forms.IBrowserFile file, IProgress<double> progress, CancellationToken token)
+    {
+        for (var percent = 0; percent <= 100; percent += 10)
+        {
+            progress.Report(percent);
+            await Task.Delay(150, token);
+        }
+    }
+}
